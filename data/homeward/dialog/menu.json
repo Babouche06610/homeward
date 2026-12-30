@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Homeward",
+  "columns": 1,
+  "pause": false,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 240,
+      "contents": "Get back to the place where you last died."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Guide me",
+      "tooltip": "Show the arrow and the distance",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger homeward set 2"
+      }
+    },
+    {
+      "label": "Stop the guide",
+      "tooltip": "Hide the arrow",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger homeward set 3"
+      }
+    },
+    {
+      "label": "Coordinates of my last death",
+      "tooltip": "Print them in the chat, only for you",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger homeward set 4"
+      }
+    },
+    {
+      "label": "Automatic start: on / off",
+      "tooltip": "Start the guide by itself after a death",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger homeward set 5"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.done"
+    },
+    "width": 200
+  }
+}

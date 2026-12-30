@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "BOX2 Homeward - find your stuff after you die",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      129,
+      0
+    ]
+  }
+}
