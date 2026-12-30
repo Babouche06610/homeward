@@ -2,7 +2,7 @@
 
 ![Homeward](assets/banner.png)
 
-[**Download BOX2_Homeward_v0.1.zip**](https://github.com/Babouche06610/homeward/releases/latest/download/BOX2_Homeward_v0.1.zip) · [Discord](https://discord.gg/box2studio)
+[**Download BOX2_Homeward_v0.1.zip**](https://github.com/Babouche06610/homeward/raw/main/download/BOX2_Homeward_v0.1.zip) · [Discord](https://discord.gg/box2studio)
 
 You died. Your stuff did not. Homeward puts an arrow above your hotbar that points to the place where you died, with the distance, the height difference and the time your items have left.
 
